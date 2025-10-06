@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Rubik 3D</title>
+    <style>
+        html, body { height: 100%; margin: 0; background: #0f1116; }
+        #app { width: 100%; height: 100%; }
+        .hud { position: fixed; top: 12px; left: 12px; color: #e9eef5; font-family: ui-sans-serif, system-ui; background: #111826bb; padding: 8px 12px; border-radius: 10px; }
+    </style>
+</head>
+<body>
+<div class="hud">
+    <div>Rubik 3D</div>
+    <button id="solveBtn">Armar cubo</button>
+    <button id="gpBtn">Activar gamepad</button>
+    <div id="gp-status" style="margin-top:6px;font-size:12px;opacity:.85">
+        🎮 Gamepad: no detectado
+    </div>
+
+
+    <div style="font-size:12px;opacity:.8;margin-top:4px">
+        D-Pad = U/D/L/R • A=F • X=B • LT/LB = inversa • Stick derecho = rotar
+    </div>
+</div>
+
+<div id="app"></div>
+<script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+      }
+    }
+</script>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
